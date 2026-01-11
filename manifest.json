@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Access Analytics Collector",
+  "version": "1.0",
+  "description": "Collects access statistics from note.com and Vercel apps.",
+  "permissions": [
+    "alarms",
+    "storage",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "https://note.com/*",
+    "https://10-gemini-cli.vercel.app/*",
+    "https://map-zeta-puce.vercel.app/*",
+    "https://sora-antigravity-officialsite2.vercel.app/*",
+    "https://sora-image-ratio-changer.vercel.app/*",
+    "https://3-dmeiro.vercel.app/*",
+    "https://pomodo-ro2-jognyj72l-sorattigos-projects.vercel.app/*",
+    "https://busuanzi.ibruce.info/*",
+    "https://api.counterapi.dev/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
